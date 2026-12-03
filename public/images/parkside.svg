@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 150" role="img" aria-labelledby="title desc">
+  <title id="title">Parkside logo concept</title>
+  <desc id="desc">A crisp parking sign and lane mark paired with the Parkside wordmark.</desc>
+  <rect x="18" y="19" width="112" height="112" rx="25" fill="#c8f169"/>
+  <path d="M49 105V46h29c17 0 27 9 27 24s-10 24-27 24H65v11zm16-25h13c7 0 11-4 11-10s-4-10-11-10H65z" fill="#17201c"/>
+  <path d="M40 118h68" stroke="#88ac3c" stroke-linecap="round" stroke-width="3"/>
+  <path d="M49 118h12m10 0h12m10 0h12" stroke="#f5f8ee" stroke-linecap="round" stroke-width="3"/>
+  <text x="158" y="91" fill="#17201c" font-family="Outfit, Avenir Next, Arial, sans-serif" font-size="61" font-weight="700" letter-spacing="-3">parkside</text>
+  <circle cx="442" cy="76" r="4" fill="#91bb37"/>
+  <text x="162" y="117" fill="#727d73" font-family="DM Mono, Consolas, monospace" font-size="11" letter-spacing="2.2">LESS CIRCLING. MORE ARRIVING.</text>
+</svg>

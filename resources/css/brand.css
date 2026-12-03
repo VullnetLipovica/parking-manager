@@ -1,0 +1,19 @@
+.brand-logo {
+    display: block;
+    width: 150px;
+    height: auto;
+}
+
+.site-footer .brand-logo {
+    width: 130px;
+}
+
+@media (max-width: 680px) {
+    .brand-logo {
+        width: 128px;
+    }
+
+    .site-footer .brand-logo {
+        width: 118px;
+    }
+}
